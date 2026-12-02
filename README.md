@@ -3,7 +3,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0078FF&height=220&section=header&text=Carlos%20Diego&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Software%20Engineering%20%7C%20Applied%20AI&descAlignY=55&descSize=20"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Full+Stack+Software+Engineer;Applied+AI+Engineering+Student;Python+%7C+Django+%7C+PostgreSQL;Building+Intelligent+Solutions)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+%7C+Python+%26+Django;System+Integration+%7C+REST+%26+SOAP;Legacy+Data+Migration+to+PostgreSQL;Applied+AI+Postgraduate+Student)](https://git.io/typing-svg)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carlos-diego-fs/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/carlosdiego369)
@@ -12,73 +12,39 @@
 
 ## 👨‍💻 About Me
 
-I'm a Full Stack Software Engineer from Brazil, passionate about technology, software architecture and artificial intelligence.
+Full stack developer working with **Python and Django** on a management system for Brazilian real estate registry offices, running in production for multiple clients.
 
-- 💼 Full Stack Developer at Prime Tecnologia
-- 🎓 Postgraduate Student in Applied AI Software Engineering — Erick Wendel
-- 🐍 Experienced with Python, Django and PostgreSQL
-- 🔗 Working with APIs, system integrations and database migrations
-- 🤖 Exploring Artificial Intelligence, LLMs and AI Agents
-- 🚀 Focused on building scalable and intelligent software solutions
-- 📍 Uberlândia, Minas Gerais, Brazil
-
----
-
-## 🎓 Education & Continuous Learning
-
-### Applied AI Software Engineering — Postgraduate Program
-
-**Erick Wendel | In progress**
-
-My areas of interest and learning:
-
-- Artificial Intelligence Engineering
-- Large Language Models (LLMs)
-- AI Agents and Automation
-- Retrieval-Augmented Generation (RAG)
-- Prompt Engineering
-- AI-powered Software Architecture
-- Software Engineering Best Practices
+- 🔗 **System integration:** REST and SOAP web services (national registry operator ONR, e-invoice/NFS-e providers), XML, digital signature validation
+- 🗄️ **Legacy data migration:** built the pipeline that moves records from InterSystems Caché/IRIS (MUMPS) to PostgreSQL — staging database, idempotent and resumable loads, pre/post-load validation, LGPD compliance
+- 🏛️ Previously: Oracle PL/SQL and Spring Boot on public-sector systems, and 6 years supporting systems used by Uberlândia city hall
+- 🎓 Postgraduate student in **Applied AI Software Engineering** (UniPDS, Dec/2026 – Dec/2027)
+- 🌎 Uberlândia, Brazil — open to remote roles
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Languages & Frameworks
-
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,django,js,html,css" />
+<img src="https://skillicons.dev/icons?i=python,django,postgres,js,java,spring,redis,docker,git,linux,vscode,postman" />
 
 </div>
 
-### Databases
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql" />
-
-</div>
-
-### Tools & Development Environment
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=git,github,linux,ubuntu,vscode,postman" />
-
-</div>
+Also: Oracle PL/SQL · SOAP/XML · Celery · pytest · InterSystems Caché · Firebird
 
 ---
 
-## 🤖 Artificial Intelligence Roadmap
+## 📌 Featured Project
 
-- [ ] AI Engineering Fundamentals
-- [ ] Large Language Models
-- [ ] Prompt Engineering
-- [ ] AI Agents
-- [ ] RAG Applications
-- [ ] Intelligent Automation
-- [ ] Production-ready AI Applications
+**[vacinas_pet](https://github.com/carlosdiego369/vacinas_pet)** — REST API for pet vaccination records: Django REST Framework, JWT auth, clinic/tutor roles, multi-tenant data isolation, Docker.
+
+---
+
+## 🤖 Currently Learning
+
+LLMs · RAG · AI agents — and how to bring them into existing production systems.
+
+Next: a RAG assistant for Brazilian Public Records Law (Lei 6.015/73) with article citations.
 
 ---
 
@@ -97,16 +63,6 @@ My areas of interest and learning:
 <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=carlosdiego369&theme=tokyo-night&hide_border=true"/>
 
 </div>
-
----
-
-## 🎯 Professional Goals
-
-- Build scalable and maintainable software.
-- Develop intelligent applications powered by AI.
-- Improve software architecture and engineering skills.
-- Contribute to open-source projects.
-- Connect software engineering with artificial intelligence.
 
 ---
 
