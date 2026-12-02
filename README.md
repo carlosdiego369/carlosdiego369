@@ -86,15 +86,15 @@ My areas of interest and learning:
 
 <div align="center">
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=carlosdiego369&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=carlosdiego369&theme=tokyonight"/>
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=carlosdiego369&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=carlosdiego369&theme=tokyonight"/>
 
-</div>
+<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=carlosdiego369&theme=tokyonight"/>
 
-<div align="center">
+<img width="98%" src="https://streak-stats.demolab.com?user=carlosdiego369&theme=tokyonight&hide_border=true"/>
 
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=carlosdiego369&theme=tokyo-night&hide_border=true"/>
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=carlosdiego369&theme=tokyo-night&hide_border=true"/>
 
 </div>
 
